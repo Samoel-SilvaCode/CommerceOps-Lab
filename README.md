@@ -168,4 +168,4 @@ Para evoluir o projeto em direção a uma arquitetura de produção, seriam nece
 
 Bootstrap é distribuído sob licença MIT. O aviso de licença está preservado no arquivo CSS. Fotografias ilustrativas são carregadas via Pexels, com fallback para artes vetoriais locais. Referências: [banner](https://www.pexels.com/photo/a-computer-monitor-headphones-and-mouse-on-a-desk-27559555/), [headphones](https://www.pexels.com/photo/black-studio-headphones-on-white-background-30428610/), [teclado](https://www.pexels.com/photo/modern-black-mechanical-keyboard-on-wooden-desk-36203655/), [mouse](https://www.pexels.com/photo/close-up-of-a-modern-white-wireless-mouse-32755767/). A experiência de compra utiliza referências de navegação e apresentação de lojas virtuais, sem associação com elas.
 
-Projeto de estudo e portfólio. Sugestões e contribuições são bem-vindas por meio das Issues do repositório.
+Projeto de estudo e portfólio. Sugestões e contribuições são bem-vindas por meio das Issues do repositório..
